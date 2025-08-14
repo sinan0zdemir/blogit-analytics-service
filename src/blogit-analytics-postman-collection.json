@@ -1,0 +1,788 @@
+{
+  "info": {
+    "name": "blogit-analytics-service API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "getAnalyticsEvent",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//analyticsevents/:analyticsEventId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "analyticsevents",
+            ":analyticsEventId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createAnalyticsEvent",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"eventType\": \"Enum\",\n  \"entityType\": \"Enum\",\n  \"entityId\": \"ID\",\n  \"userId\": \"ID\",\n  \"eventTimestamp\": \"Date\",\n  \"details\": \"Object\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//analyticsevents",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "analyticsevents"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateAnalyticsEvent",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//analyticsevents/:analyticsEventId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "analyticsevents",
+            ":analyticsEventId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteAnalyticsEvent",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//analyticsevents/:analyticsEventId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "analyticsevents",
+            ":analyticsEventId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listAnalyticsEvents",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//analyticsevents",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "analyticsevents"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getArticleMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//articlemetricses/:articleMetricsId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "articlemetricses",
+            ":articleMetricsId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createArticleMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"articleId\": \"ID\",\n  \"metricType\": \"Enum\",\n  \"periodStart\": \"Date\",\n  \"value\": \"Double\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//articlemetricses",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "articlemetricses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateArticleMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"value\": \"Double\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//articlemetricses/:articleMetricsId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "articlemetricses",
+            ":articleMetricsId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteArticleMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//articlemetricses/:articleMetricsId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "articlemetricses",
+            ":articleMetricsId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listArticleMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//articlemetrics",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "articlemetrics"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getAuthorMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//authormetricses/:authorMetricsId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "authormetricses",
+            ":authorMetricsId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createAuthorMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"authorId\": \"ID\",\n  \"metricType\": \"Enum\",\n  \"periodStart\": \"Date\",\n  \"value\": \"Double\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//authormetricses",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "authormetricses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateAuthorMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"value\": \"Double\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//authormetricses/:authorMetricsId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "authormetricses",
+            ":authorMetricsId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteAuthorMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//authormetricses/:authorMetricsId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "authormetricses",
+            ":authorMetricsId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listAuthorMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//authormetrics",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "authormetrics"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getDomainMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//domainmetricses/:domainMetricsId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "domainmetricses",
+            ":domainMetricsId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createDomainMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"domainId\": \"ID\",\n  \"metricType\": \"Enum\",\n  \"periodStart\": \"Date\",\n  \"value\": \"Double\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//domainmetricses",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "domainmetricses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateDomainMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"value\": \"Double\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//domainmetricses/:domainMetricsId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "domainmetricses",
+            ":domainMetricsId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteDomainMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//domainmetricses/:domainMetricsId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "domainmetricses",
+            ":domainMetricsId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listDomainMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//domainmetrics",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "domainmetrics"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getPlatformMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//platformmetricses/:platformMetricsId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "platformmetricses",
+            ":platformMetricsId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createPlatformMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"metricType\": \"Enum\",\n  \"periodStart\": \"Date\",\n  \"value\": \"Double\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//platformmetricses",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "platformmetricses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updatePlatformMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"value\": \"Double\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//platformmetricses/:platformMetricsId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "platformmetricses",
+            ":platformMetricsId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deletePlatformMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//platformmetricses/:platformMetricsId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "platformmetricses",
+            ":platformMetricsId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listPlatformMetrics",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//platformmetrics",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "platformmetrics"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

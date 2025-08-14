@@ -1,0 +1,15 @@
+module.exports = {
+  createDomainMetrics: require("./createDomainMetrics"),
+  getIdListOfDomainMetricsByField: require("./getIdListOfDomainMetricsByField"),
+  getDomainMetricsById: require("./getDomainMetricsById"),
+  getDomainMetricsAggById: require("./getDomainMetricsAggById"),
+  getDomainMetricsListByQuery: require("./getDomainMetricsListByQuery"),
+  getDomainMetricsStatsByQuery: require("./getDomainMetricsStatsByQuery"),
+  getDomainMetricsByQuery: require("./getDomainMetricsByQuery"),
+  updateDomainMetricsById: require("./updateDomainMetricsById"),
+  updateDomainMetricsByIdList: require("./updateDomainMetricsByIdList"),
+  updateDomainMetricsByQuery: require("./updateDomainMetricsByQuery"),
+  deleteDomainMetricsById: require("./deleteDomainMetricsById"),
+  deleteDomainMetricsByQuery: require("./deleteDomainMetricsByQuery"),
+  getDomainMetricsByDomainId: require("./getDomainMetricsByDomainId"),
+};

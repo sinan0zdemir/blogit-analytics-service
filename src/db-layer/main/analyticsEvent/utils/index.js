@@ -1,0 +1,15 @@
+module.exports = {
+  createAnalyticsEvent: require("./createAnalyticsEvent"),
+  getIdListOfAnalyticsEventByField: require("./getIdListOfAnalyticsEventByField"),
+  getAnalyticsEventById: require("./getAnalyticsEventById"),
+  getAnalyticsEventAggById: require("./getAnalyticsEventAggById"),
+  getAnalyticsEventListByQuery: require("./getAnalyticsEventListByQuery"),
+  getAnalyticsEventStatsByQuery: require("./getAnalyticsEventStatsByQuery"),
+  getAnalyticsEventByQuery: require("./getAnalyticsEventByQuery"),
+  updateAnalyticsEventById: require("./updateAnalyticsEventById"),
+  updateAnalyticsEventByIdList: require("./updateAnalyticsEventByIdList"),
+  updateAnalyticsEventByQuery: require("./updateAnalyticsEventByQuery"),
+  deleteAnalyticsEventById: require("./deleteAnalyticsEventById"),
+  deleteAnalyticsEventByQuery: require("./deleteAnalyticsEventByQuery"),
+  getAnalyticsEventByEntityId: require("./getAnalyticsEventByEntityId"),
+};

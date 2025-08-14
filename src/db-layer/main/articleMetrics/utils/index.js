@@ -1,0 +1,15 @@
+module.exports = {
+  createArticleMetrics: require("./createArticleMetrics"),
+  getIdListOfArticleMetricsByField: require("./getIdListOfArticleMetricsByField"),
+  getArticleMetricsById: require("./getArticleMetricsById"),
+  getArticleMetricsAggById: require("./getArticleMetricsAggById"),
+  getArticleMetricsListByQuery: require("./getArticleMetricsListByQuery"),
+  getArticleMetricsStatsByQuery: require("./getArticleMetricsStatsByQuery"),
+  getArticleMetricsByQuery: require("./getArticleMetricsByQuery"),
+  updateArticleMetricsById: require("./updateArticleMetricsById"),
+  updateArticleMetricsByIdList: require("./updateArticleMetricsByIdList"),
+  updateArticleMetricsByQuery: require("./updateArticleMetricsByQuery"),
+  deleteArticleMetricsById: require("./deleteArticleMetricsById"),
+  deleteArticleMetricsByQuery: require("./deleteArticleMetricsByQuery"),
+  getArticleMetricsByArticleId: require("./getArticleMetricsByArticleId"),
+};

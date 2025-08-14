@@ -1,0 +1,73 @@
+
+syntax = "proto3";
+
+package analytics;
+
+import "google/protobuf/struct.proto";
+import "google/protobuf/timestamp.proto";
+message analyticsEvent {
+    string id = 1;
+    int32 eventType = 2;
+    int32 entityType = 3;
+    string entityId = 4;
+    string userId = 5;
+    google.protobuf.Timestamp eventTimestamp = 6;
+    google.protobuf.Struct details = 7;
+}
+message articleMetrics {
+    string id = 1;
+    string articleId = 2;
+    int32 metricType = 3;
+    google.protobuf.Timestamp periodStart = 4;
+    double value = 5;
+}
+message authorMetrics {
+    string id = 1;
+    string authorId = 2;
+    int32 metricType = 3;
+    google.protobuf.Timestamp periodStart = 4;
+    double value = 5;
+}
+message domainMetrics {
+    string id = 1;
+    string domainId = 2;
+    int32 metricType = 3;
+    google.protobuf.Timestamp periodStart = 4;
+    double value = 5;
+}
+message platformMetrics {
+    string id = 1;
+    int32 metricType = 2;
+    google.protobuf.Timestamp periodStart = 3;
+    double value = 4;
+}
+
+
+
+
+
+
+
+
+message VoidRequest {}
+
+message CurrentUserReply {
+    string userId = 1;
+    string sessionId = 2;
+    string fullname = 3;
+    string email = 4;
+    string roleId = 5;
+    string avatar = 6;
+    bool emailVerified = 7;
+            repeated string userGroupNames = 8;
+    repeated string userGroupIdList = 9;string accessToken = 10;
+}
+
+message HelloMessageReply {
+    string hello = 1;
+}
+
+service analyticsService {
+    rpc currentUser(VoidRequest) returns (CurrentUserReply);
+    rpc helloMessage(VoidRequest) returns (HelloMessageReply);
+}

@@ -1,0 +1,15 @@
+module.exports = {
+  createAuthorMetrics: require("./createAuthorMetrics"),
+  getIdListOfAuthorMetricsByField: require("./getIdListOfAuthorMetricsByField"),
+  getAuthorMetricsById: require("./getAuthorMetricsById"),
+  getAuthorMetricsAggById: require("./getAuthorMetricsAggById"),
+  getAuthorMetricsListByQuery: require("./getAuthorMetricsListByQuery"),
+  getAuthorMetricsStatsByQuery: require("./getAuthorMetricsStatsByQuery"),
+  getAuthorMetricsByQuery: require("./getAuthorMetricsByQuery"),
+  updateAuthorMetricsById: require("./updateAuthorMetricsById"),
+  updateAuthorMetricsByIdList: require("./updateAuthorMetricsByIdList"),
+  updateAuthorMetricsByQuery: require("./updateAuthorMetricsByQuery"),
+  deleteAuthorMetricsById: require("./deleteAuthorMetricsById"),
+  deleteAuthorMetricsByQuery: require("./deleteAuthorMetricsByQuery"),
+  getAuthorMetricsByAuthorId: require("./getAuthorMetricsByAuthorId"),
+};
